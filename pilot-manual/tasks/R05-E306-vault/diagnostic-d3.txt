@@ -1,0 +1,14 @@
+error[E306]: missing field 'ops' in 'Result' literal
+  --> vault.jus:20:3
+   |
+20 |   { storage := storage }
+   |   ^^^^^^^^^^^^^^^^^^^^^^ missing required field 'ops'
+   |
+note: an entry body must have type 'Result'
+note: 'Result' requires 'ops : List[Operation]' and 'storage : Storage'
+note: an empty list can be checked against 'List[Operation]'
+help: supply the missing operations field: insert 'ops := [], ' at 20:5-20:5
+explanation[E306]: A record literal must supply exactly the fields
+  declared by its expected record type. A missing required field
+  makes the literal incomplete. Supply a value of the declared
+  type for each missing field.

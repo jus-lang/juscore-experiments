@@ -1,0 +1,14 @@
+error[E201]: unknown name 'seller'
+  --> escrow.jus:34:26
+   |
+34 |   { ops     := [transfer(seller, storage.price)],
+   |                          ^^^^^^ not defined in this scope
+   |
+note: 'seller' is a field of 'Storage', not a local variable
+note: the first argument of 'transfer' must have type 'Address'
+note: field 'seller' declared here (escrow.jus:12:3)
+help: access the declared storage field: replace 'seller' with 'storage.seller' at 34:26-34:32
+explanation[E201]: A name used in an expression must be defined and
+  visible in the current scope. Local variables and parameters are
+  available only within their scope. Record fields are accessed
+  through a record expression, not as standalone variables.
