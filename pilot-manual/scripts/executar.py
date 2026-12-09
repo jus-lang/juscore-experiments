@@ -169,7 +169,7 @@ def executar(args, tarefas, prompts, materiais):
             return 1
 
     cliente = anthropic.Anthropic()
-    info_modelo = cliente.models.retrieve(MODELO).to_dict()
+    info_modelo = cliente.models.retrieve(MODELO).to_dict(mode="json")
 
     if manifesto is None:
         criado_utc, criado_local = agora()
@@ -214,7 +214,7 @@ def executar(args, tarefas, prompts, materiais):
             print(f"[{k}/{len(pendentes)}] {nome}: erro da API ({type(e).__name__}); ver erros.jsonl")
             continue
         fim_utc, _ = agora()
-        bruta = mensagem.to_dict()
+        bruta = mensagem.to_dict(mode="json")
         gravar_novo(saida / f"{nome}.json", {
             "piloto": PILOTO,
             "execucao": nome,
