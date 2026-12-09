@@ -35,7 +35,7 @@ python3 pilot-manual/scripts/cegar.py --pacote PASTA --mapeamento ARQUIVO.csv
   - as versões do SDK e do Python;
   - o commit e o hash de cada um dos 12 prompts.
 - Se uma chamada falhar, o erro vai para `runs/erros.jsonl`. Rodar o script de novo executa só as execuções que faltam, e nenhum arquivo é sobrescrito.
-- Ainda não está definido onde ficam o pacote, o mapeamento e as saídas brutas até o fim da avaliação (ponto 7 de `avaliacao.md`).
+- As 36 execuções foram feitas em 09/12/2026. Onde ficam as saídas brutas, o mapeamento e o pacote está no ponto 7 de `avaliacao.md`: `runs/` e `lacrado/` ficam fora do git, e `avaliacao-cega/` é o pacote dos avaliadores.
 
 ## Erro introduzido em cada tarefa
 

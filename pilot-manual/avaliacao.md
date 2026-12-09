@@ -82,4 +82,15 @@ O agente não resolveu nenhum destes pontos. Eles ficam para Gelinton decidir co
 4. **C4 na R06.** O modelo não tem como saber a mensagem original do braço, `fail("escrow already cancelled")`. Falta definir se conta como comportamento preservado um `fail` com outra mensagem ou um curinga (`| _ => ...`) que falha.
 5. **D3L na R04 e na R06.** Na R04 há duas sugestões, e na R06 a sugestão não traz a edição exata. Falta definir o que conta como "literalmente" nos dois casos.
 6. **Medida de concordância.** O plano diz "registramos a concordância", mas não diz como medi-la. Só estatística descritiva.
-7. **Guarda das saídas brutas e do mapeamento.** As saídas brutas trazem a variante, e é Gelinton quem roda as 36 execuções. Falta definir onde ficam as saídas brutas e o mapeamento até o fim da avaliação. Também falta definir o que fazer se o texto de uma resposta revelar a variante, por exemplo citando a explicação ou a sugestão do D3.
+7. **Guarda das saídas brutas e do mapeamento.** As saídas brutas trazem a variante, e foi Gelinton quem rodou as 36 execuções.
+   - *Decisão de Gelinton (09/12/2026):* fazer uma cópia das saídas brutas em outro diretório e guardar o mapeamento nesse mesmo diretório.
+   - *Como ficou:* os locais foram escolhidos pelo agente dentro de `pilot-manual/`, o limite de escrita da sessão. O pacote dos avaliadores não contém a variante, a repetição nem o mapeamento.
+
+     | Pasta | Conteúdo | No git? |
+     | --- | --- | --- |
+     | `pilot-manual/runs/` | Saídas brutas originais | Não (`.git/info/exclude`, regra local de Gelinton) |
+     | `pilot-manual/lacrado/` | Cópia de `runs/` (hashes conferidos) e `mapeamento.csv` | Não (`.gitignore` próprio da pasta) |
+     | `pilot-manual/avaliacao-cega/` | Pacote dos avaliadores, gerado em 09/12 por `scripts/cegar.py` | Sim |
+
+   - Nenhum dos dois avaliadores abre `runs/` nem `lacrado/` antes do fim da avaliação.
+   - *Ainda em aberto:* o que fazer se o texto de uma resposta revelar a variante, por exemplo citando a explicação ou a sugestão do D3.

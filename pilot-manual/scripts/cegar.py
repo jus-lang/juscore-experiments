@@ -14,8 +14,10 @@ Lê as 36 execuções gravadas por executar.py e grava em DIR:
     lista.csv            o id e a tarefa de cada resposta
     planilha-modelo.csv  a planilha em branco que cada avaliador copia
 
-Os identificadores são aleatórios e não derivam da tarefa, da variante, da
-repetição nem da ordem de execução.
+Os identificadores são aleatórios, com 6 caracteres hexadecimais, e não
+derivam da tarefa, da variante, da repetição nem da ordem de execução. Os
+que contêm "D1" ou "D3" são descartados, para não parecerem o nome de uma
+variante.
 
 O mapeamento (id, tarefa, variante, repetição, arquivo bruto, stop_reason) vai
 para ARQUIVO.csv, que precisa ficar fora de DIR. Nenhum dos avaliadores deve
@@ -82,9 +84,13 @@ def main():
             "texto": texto_da_resposta(dados["resposta_bruta"]),
         })
 
+    # Um identificador hexadecimal pode conter "D1" ou "D3" por acaso, e isso
+    # pareceria o nome de uma variante. Esses identificadores são descartados.
     ids = set()
     while len(ids) < len(registros):
-        ids.add(secrets.token_hex(3).upper())
+        candidato = secrets.token_hex(3).upper()
+        if "D1" not in candidato and "D3" not in candidato:
+            ids.add(candidato)
     ids = list(ids)
     secrets.SystemRandom().shuffle(ids)
     for registro, ident in zip(registros, ids):
