@@ -2,14 +2,40 @@
 
 Fonte de todas as consultas: `jus-lang/juscore`, arquivo `docs/juscore-language-definition.md` (`0.1-draft4`), branch `m1-lexer-parser`, commit `55fd27f6fc51058083cf5fb1f73e21525af710fd`.
 
+Os estados seguem a mensagem de Jefferson de 09/12/2026, reproduzida em `plano.md`. Nela, ele aprova os materiais e o plano, com ajustes.
+
 | Artefato | Origem | Autoria | Estado |
 | --- | --- | --- | --- |
-| `plano.md` | Plano de Jefferson (05/12/2026) e materiais desta pasta | rascunho do agente (Claude Opus 5.5), a revisar | proposta |
-| `reference/juscore-definition-s3-s9.md` | Definição §3 a §9 (linhas 113 a 542), sem alteração | extração do agente | proposta |
-| `prompt/prompt.md` | Plano de 06/12 | rascunho do agente (Claude Opus 5.5), a revisar | proposta |
-| `explanations.json` | Textos de *explanation* de D3, um por código das tarefas (E201, E204, E301, E302, E306, E401), só para o piloto | Gelinton | proposta |
-| `diagnostic-d1.txt` e `diagnostic-d3.txt` em `tasks/R01` a `tasks/R06` | Catálogo (definição §10.3); o texto de *explanation* vem de `explanations.json` | escritos à mão; enviados por Gelinton | proposta |
-| `tasks/R01` a `tasks/R06` | Definição §11.1 (TimeLockVault) e §11.2 (Escrow); erros na tabela abaixo | rascunho do agente (Claude Opus 5.5), a revisar | proposta |
+| `plano.md` | Plano de Jefferson (05/12/2026), decisões dele de 09/12/2026 e materiais desta pasta | rascunho do agente (Claude Opus 5.5); ajustes de 09/12 a revisar | aprovado em 09/12, com ajustes; os ajustes ainda precisam de revisão de Sostenes e Gelinton |
+| `avaliacao.md` | Critérios C1 a C4 da mensagem de Jefferson de 09/12/2026; definição §3 a §11 | critérios de Jefferson; redação e procedimento: rascunho do agente (Claude Opus 5.5), a revisar | critérios decididos em 09/12; procedimento em proposta |
+| `reference/juscore-definition-s3-s9.md` | Definição §3 a §9 (linhas 113 a 542), sem alteração | extração do agente | aprovado em 09/12 |
+| `prompt/prompt.md` | Plano de 06/12 | rascunho do agente (Claude Opus 5.5), a revisar | aprovado em 09/12 |
+| `explanations.json` | Textos de *explanation* de D3, um por código das tarefas (E201, E204, E301, E302, E306, E401), só para o piloto | Gelinton | aprovado em 09/12 |
+| `diagnostic-d1.txt` e `diagnostic-d3.txt` em `tasks/R01` a `tasks/R06` | Catálogo (definição §10.3); o texto de *explanation* vem de `explanations.json` | escritos à mão; enviados por Gelinton | aprovado em 09/12 |
+| `tasks/R01` a `tasks/R06` | Definição §11.1 (TimeLockVault) e §11.2 (Escrow); erros na tabela abaixo | rascunho do agente (Claude Opus 5.5), a revisar | aprovado em 09/12 |
+| `scripts/executar.py` | Plano (execução das 36); decisões de Jefferson de 09/12 sobre o modelo e o registro; `AGENTS.md` | rascunho do agente (Claude Opus 5.5), a revisar por Gelinton | proposta |
+| `scripts/cegar.py` | Avaliação cega pedida por Jefferson em 09/12; procedimento em `avaliacao.md` | rascunho do agente (Claude Opus 5.5), a revisar por Gelinton | proposta |
+
+## Execução e pacote cego
+
+Rode os scripts num terminal comum, fora de qualquer sessão de agente (`AGENTS.md`). Rode-os depois do commit dos materiais, para que `runs/execucao.json` registre o commit usado.
+
+```sh
+pip install anthropic
+ant auth login    # ou defina ANTHROPIC_API_KEY
+python3 pilot-manual/scripts/executar.py --montar /tmp/prompts   # opcional: grava os 12 prompts para conferência, sem chamar a API
+python3 pilot-manual/scripts/executar.py                         # 36 chamadas; pede confirmação
+python3 pilot-manual/scripts/cegar.py --pacote PASTA --mapeamento ARQUIVO.csv
+```
+
+- `executar.py` grava cada execução em `runs/<tarefa>-<variante>-<repetição>.json`. Cada arquivo traz o pedido, a resposta bruta, o ID do modelo pedido e o devolvido, a data e a hora, os tokens e o `stop_reason`.
+- `runs/execucao.json` registra:
+  - a semente e a ordem sorteada;
+  - os parâmetros e a data de corte informada pelo fornecedor;
+  - as versões do SDK e do Python;
+  - o commit e o hash de cada um dos 12 prompts.
+- Se uma chamada falhar, o erro vai para `runs/erros.jsonl`. Rodar o script de novo executa só as execuções que faltam, e nenhum arquivo é sobrescrito.
+- Ainda não está definido onde ficam o pacote, o mapeamento e as saídas brutas até o fim da avaliação (ponto 7 de `avaliacao.md`).
 
 ## Erro introduzido em cada tarefa
 
