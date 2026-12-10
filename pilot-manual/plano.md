@@ -97,6 +97,7 @@ O script [`scripts/executar.py`](scripts/executar.py) faz as chamadas e grava es
 | Avaliação cega: renomear as 36 respostas com identificadores aleatórios e guardar o mapeamento à parte | Procedimento em [`avaliacao.md`](avaliacao.md). A renomeação acontece depois das execuções |
 | Citação do plano corrigida e data nova registrada logo abaixo | "Texto original de Jefferson (05/12/2026)", no fim deste arquivo |
 | Ameaças já conhecidas, para Sostenes | "Ameaças a registrar", abaixo |
+| Respostas sobre a avaliação (noite de 09/12): coluna `variante_revelada`, espaços no C2, respostas fora do formato, guarda do mapeamento e concordância | Pontos 1, 2, 6 e 7 de "Pontos a alinhar antes da avaliação", em [`avaliacao.md`](avaliacao.md). A mensagem está no fim deste arquivo |
 
 ## Questões do plano e decisões de Jefferson (09/12)
 
@@ -229,3 +230,27 @@ Relatada por Gelinton na sessão do agente em 09/12/2026. O texto não foi alter
 > 12/12, 18h: integração, leitura a frio e ajustes finais. Aprovo à noite.
 >
 > 13/12, até meio-dia: submissão.
+
+## Mensagem de Jefferson sobre a avaliação (09/12/2026, à noite)
+
+Colada por Gelinton na sessão do agente em 09/12/2026, às 22h57 (GMT-3). O texto não indica o remetente. Às 23h05, Gelinton confirmou na mesma sessão que a mensagem é de Jefferson. O texto não foi alterado; só a separação das linhas foi adaptada ao Markdown.
+
+> Respostas e ajustes para a avaliação:
+>
+> 1. Resposta que revela a variante. O avaliador avalia normalmente e marca uma coluna nova na planilha, variante_revelada (sim/não, com o motivo nas observações). Nenhuma resposta é excluída. Excluir tenderia a tirar justamente respostas de D3 e enviesaria a comparação. O artigo informa quantos casos houve. Os critérios são objetivos (compila, especificação, erro novo, comportamento), então saber a variante pesa pouco. Pelo que vi, nenhuma das 36 respostas cita a explanation ou a linha help:.
+>
+> 2. Espaços no C2. Mudança só de espaços ou de quebras de linha não conta como alteração da especificação, porque a sintaxe é insensível ao layout. Usem diff -w e anotem os casos nas observações.
+>
+> 3. Respostas fora do formato. As 36 têm exatamente um bloco de código, então o ponto 1 do avaliacao.md não se aplica a este piloto. Registrem isso no arquivo.
+>
+> 4. Guarda do mapeamento. O Gelinton gerou o mapeamento e também avalia, então a cegueira dele depende de compromisso, não de impedimento técnico. Para deixar isso verificável:
+>
+> antes de começar a avaliação, publiquem no PR o SHA-256 do mapeamento.csv e do execucao.json. Assim fica provado que nada mudou depois;
+>
+> Gelinton, me mande um zip da pasta lacrado/ (por e-mail ou num link privado do Drive). Eu guardo a cópia fora da sua máquina e só abro depois que vocês terminarem;
+>
+> o artigo vai dizer que um dos avaliadores executou o piloto, mas não consultou o mapeamento antes de terminar a avaliação.
+>
+> 5. Concordância. Cada um avalia sozinho, sem conversar sobre as respostas, até os dois terminarem. Depois: concordância percentual e kappa de Cohen por critério, resolução das divergências, e só então o mapeamento é aberto.
+>
+> Prazo: as planilhas preenchidas até amanhã (10/12) às 18h. É o ponto de corte do piloto.

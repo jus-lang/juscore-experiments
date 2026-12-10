@@ -7,7 +7,8 @@ Os estados seguem a mensagem de Jefferson de 09/12/2026, reproduzida em `plano.m
 | Artefato | Origem | Autoria | Estado |
 | --- | --- | --- | --- |
 | `plano.md` | Plano de Jefferson (05/12/2026), decisões dele de 09/12/2026 e materiais desta pasta | rascunho do agente (Claude Opus 5.5); ajustes de 09/12 a revisar | aprovado em 09/12, com ajustes; os ajustes ainda precisam de revisão de Sostenes e Gelinton |
-| `avaliacao.md` | Critérios C1 a C4 da mensagem de Jefferson de 09/12/2026; definição §3 a §11 | critérios de Jefferson; redação e procedimento: rascunho do agente (Claude Opus 5.5), a revisar | critérios decididos em 09/12; procedimento em proposta |
+| `avaliacao.md` | Critérios C1 a C4 da mensagem de Jefferson de 09/12/2026; mensagem de Jefferson sobre a avaliação da noite de 09/12/2026, reproduzida em `plano.md`; definição §3 a §11 | critérios e decisões de Jefferson; redação e procedimento: rascunho do agente (Claude Opus 5.5), a revisar | critérios decididos em 09/12; pontos 1, 2, 6 e 7 decididos na noite de 09/12; pontos 3, 4 e 5 em aberto; o restante do procedimento em proposta |
+| `avaliacao-cega/planilha-modelo.csv` | Gerada por `scripts/cegar.py` em 09/12; coluna `variante_revelada` acrescentada à mão pelo agente na noite de 09/12 | agente (Claude Opus 5.5), a revisar | coluna decidida na noite de 09/12 |
 | `reference/juscore-definition-s3-s9.md` | Definição §3 a §9 (linhas 113 a 542), sem alteração | extração do agente | aprovado em 09/12 |
 | `prompt/prompt.md` | Plano de 06/12 | rascunho do agente (Claude Opus 5.5), a revisar | aprovado em 09/12 |
 | `explanations.json` | Textos de *explanation* de D3, um por código das tarefas (E201, E204, E301, E302, E306, E401), só para o piloto | Gelinton | aprovado em 09/12 |
