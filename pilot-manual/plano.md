@@ -97,7 +97,7 @@ O script [`scripts/executar.py`](scripts/executar.py) faz as chamadas e grava es
 | Avaliação cega: renomear as 36 respostas com identificadores aleatórios e guardar o mapeamento à parte | Procedimento em [`avaliacao.md`](avaliacao.md). A renomeação acontece depois das execuções |
 | Citação do plano corrigida e data nova registrada logo abaixo | "Texto original de Jefferson (05/12/2026)", no fim deste arquivo |
 | Ameaças já conhecidas, para Sostenes | "Ameaças a registrar", abaixo |
-| Respostas sobre a avaliação (noite de 09/12): coluna `variante_revelada`, espaços no C2, respostas fora do formato, guarda do mapeamento e concordância | Pontos 1, 2, 6 e 7 de "Pontos a alinhar antes da avaliação", em [`avaliacao.md`](avaliacao.md). A mensagem está no fim deste arquivo |
+| Respostas sobre a avaliação (tarde de 09/12): coluna `variante_revelada`, espaços no C2, respostas fora do formato, guarda do mapeamento e concordância | Pontos 1, 2, 6 e 7 de "Pontos a alinhar antes da avaliação", em [`avaliacao.md`](avaliacao.md). A mensagem está no fim deste arquivo |
 
 ## Questões do plano e decisões de Jefferson (09/12)
 
@@ -231,9 +231,11 @@ Relatada por Gelinton na sessão do agente em 09/12/2026. O texto não foi alter
 >
 > 13/12, até meio-dia: submissão.
 
-## Mensagem de Jefferson sobre a avaliação (09/12/2026, à noite)
+## Mensagem de Jefferson sobre a avaliação (09/12/2026, 14h49)
 
 Colada por Gelinton na sessão do agente em 09/12/2026, às 22h57 (GMT-3). O texto não indica o remetente. Às 23h05, Gelinton confirmou na mesma sessão que a mensagem é de Jefferson. O texto não foi alterado; só a separação das linhas foi adaptada ao Markdown.
+
+Correção de 11/12/2026: Gelinton colou na sessão do agente o fio das mensagens de Jefferson. Por ele, a mensagem foi enviada às 14h49, e não à noite, como este título dizia até 11/12. O fio não traz a data, e 09/12 vem do prazo "até amanhã (10/12)". No fio, a mensagem começa com "Gelinton e Sostenes, boa tarde! Ótimo trabalho com as execuções e o pacote." e termina com "Abraço". Essas frases não estavam no texto colado em 09/12.
 
 > Respostas e ajustes para a avaliação:
 >
