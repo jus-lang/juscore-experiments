@@ -7,7 +7,8 @@ Os estados seguem a mensagem de Jefferson de 09/12/2026, reproduzida em `plano.m
 | Artefato | Origem | Autoria | Estado |
 | --- | --- | --- | --- |
 | `plano.md` | Plano de Jefferson (05/12/2026), decisões dele de 09/12/2026 e materiais desta pasta | rascunho do agente (Claude Opus 5.5); ajustes de 09/12 a revisar | aprovado em 09/12, com ajustes; os ajustes ainda precisam de revisão de Sostenes e Gelinton |
-| `avaliacao.md` | Critérios C1 a C4 da mensagem de Jefferson de 09/12/2026; mensagem de Jefferson sobre a avaliação da noite de 09/12/2026, reproduzida em `plano.md`; definição §3 a §11 | critérios e decisões de Jefferson; redação e procedimento: rascunho do agente (Claude Opus 5.5), a revisar | critérios decididos em 09/12; pontos 1, 2, 6 e 7 decididos na noite de 09/12; pontos 3, 4 e 5 em aberto; o restante do procedimento em proposta |
+| `avaliacao.md` | Critérios C1 a C4 da mensagem de Jefferson de 09/12/2026; mensagem de Jefferson sobre a avaliação da noite de 09/12/2026, reproduzida em `plano.md`; mensagem de 11/12/2026, colada por Gelinton, com autoria não confirmada na sessão; definição §3 a §11 | critérios e decisões de Jefferson; redação e procedimento: rascunho do agente (Claude Opus 5.5), a revisar | critérios decididos em 09/12; pontos 1, 2, 6 e 7 decididos na noite de 09/12; ponto 6 completado e pontos 3, 4 e 5 declarados irrelevantes pelos dados na mensagem de 11/12; mapeamento aberto em 11/12 e piloto com uma avaliação, pela mensagem de Jefferson da noite de 11/12; o restante do procedimento em proposta |
+| `runs/` | Saídas brutas das 36 execuções de 09/12/2026 e `execucao.json`, gravados por `scripts/executar.py`, sem edição | execução: Gelinton | incluídas no PR #1 a pedido de Jefferson (mensagem da noite de 11/12, reproduzida em `avaliacao.md`) |
 | `avaliacao-cega/planilha-modelo.csv` | Gerada por `scripts/cegar.py` em 09/12; coluna `variante_revelada` acrescentada à mão pelo agente na noite de 09/12 | agente (Claude Opus 5.5), a revisar | coluna decidida na noite de 09/12 |
 | `reference/juscore-definition-s3-s9.md` | Definição §3 a §9 (linhas 113 a 542), sem alteração | extração do agente | aprovado em 09/12 |
 | `prompt/prompt.md` | Plano de 06/12 | rascunho do agente (Claude Opus 5.5), a revisar | aprovado em 09/12 |
@@ -36,7 +37,7 @@ python3 pilot-manual/scripts/cegar.py --pacote PASTA --mapeamento ARQUIVO.csv
   - as versões do SDK e do Python;
   - o commit e o hash de cada um dos 12 prompts.
 - Se uma chamada falhar, o erro vai para `runs/erros.jsonl`. Rodar o script de novo executa só as execuções que faltam, e nenhum arquivo é sobrescrito.
-- As 36 execuções foram feitas em 09/12/2026. Onde ficam as saídas brutas, o mapeamento e o pacote está no ponto 7 de `avaliacao.md`: `runs/` e `lacrado/` ficam fora do git, e `avaliacao-cega/` é o pacote dos avaliadores.
+- As 36 execuções foram feitas em 09/12/2026. Onde ficam as saídas brutas, o mapeamento e o pacote está no ponto 7 de `avaliacao.md`: `lacrado/` fica fora do git, e `avaliacao-cega/` é o pacote dos avaliadores. `runs/` ficou fora do git até o mapeamento ser aberto e entra no PR #1 a pedido de Jefferson (11/12).
 
 ## Erro introduzido em cada tarefa
 
