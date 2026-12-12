@@ -1,0 +1,14 @@
+error[E401]: match is not exhaustive: missing 'Cancelled'
+  --> escrow.jus:43:3
+   |
+43 |   match storage.state with
+   |   ^^^^^^^^^^^^^^^^^^^^^^^^ 'Cancelled' is not covered
+   |
+note: 'State' has constructors 'AwaitingPayment', 'AwaitingDelivery', 'Complete' and 'Cancelled'
+note: 'State' declared here (escrow.jus:3:11)
+help: add an arm: '| Cancelled => ...'
+explanation[E401]: A match expression must cover every constructor
+  of the matched inductive type or Option type. A wildcard arm can
+  cover otherwise unmatched constructors. Add the missing cases or
+  a suitable wildcard, ensuring that the arms have compatible
+  result types.

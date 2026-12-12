@@ -1,0 +1,166 @@
+{
+  "piloto": "pilot-manual",
+  "criado_utc": "2026-12-09T14:12:02.754318+00:00",
+  "criado_local": "2026-12-09T11:12:02.754318-03:00",
+  "modelo": "claude-sonnet-5-5",
+  "modelo_api": {
+    "id": "claude-sonnet-5-5",
+    "capabilities": {
+      "batch": {
+        "supported": true
+      },
+      "citations": {
+        "supported": true
+      },
+      "code_execution": {
+        "supported": true
+      },
+      "context_management": {
+        "clear_thinking_20251015": {
+          "supported": true
+        },
+        "clear_tool_uses_20250919": {
+          "supported": true
+        },
+        "compact_20260112": {
+          "supported": true
+        },
+        "supported": true
+      },
+      "effort": {
+        "high": {
+          "supported": true
+        },
+        "low": {
+          "supported": true
+        },
+        "max": {
+          "supported": true
+        },
+        "medium": {
+          "supported": true
+        },
+        "supported": true,
+        "xhigh": {
+          "supported": true
+        }
+      },
+      "image_input": {
+        "supported": true
+      },
+      "pdf_input": {
+        "supported": true
+      },
+      "server_tools": {
+        "code_execution": {
+          "supported": true
+        },
+        "supported": true,
+        "web_search": {
+          "supported": true
+        }
+      },
+      "structured_outputs": {
+        "supported": true
+      },
+      "thinking": {
+        "supported": true,
+        "types": {
+          "adaptive": {
+            "supported": true
+          },
+          "between_tools": {
+            "supported": true
+          },
+          "disabled": {
+            "supported": false
+          },
+          "enabled": {
+            "supported": false
+          }
+        }
+      }
+    },
+    "created_at": "2026-09-28T00:00:00Z",
+    "deprecated_at": null,
+    "display_name": "Claude Sonnet 5.5",
+    "lifecycle": "active",
+    "line": "sonnet",
+    "max_input_tokens": 1000000,
+    "max_tokens": 128000,
+    "retires_at": null,
+    "type": "model"
+  },
+  "data_de_corte_informada_pelo_fornecedor": {
+    "reliable_knowledge_cutoff": "Jun 2026",
+    "training_data_cutoff": "Jun 2026",
+    "fonte": "https://platform.claude.com/docs/en/about-claude/models/overview, consultada em 09/12/2026"
+  },
+  "max_tokens": 64000,
+  "parametros_omitidos": [
+    "temperature",
+    "top_p",
+    "top_k",
+    "thinking",
+    "output_config.effort"
+  ],
+  "sdk_anthropic": "2.18.0",
+  "python": "3.10.12",
+  "git": {
+    "commit": "7aec8999a1908c005645f44e539a3948ab31a9df",
+    "alteracoes_nao_commitadas_em_pilot_manual": false
+  },
+  "materiais_sha256": {
+    "R01-D1": "5cf1aa0f3c2537bf17f738a94ffc356dee5c1a31b636a185224e521808d1d75c",
+    "R01-D3": "008c2385635e6aa2ec2cf0775b5de7256551622b89c9e8511264852c7d05d39a",
+    "R02-D1": "870b773d55a1a8a6983417506ac4ce6ad824a5b2ffb967c56eb296a0aa395cba",
+    "R02-D3": "cead9bb11c950036da53ae1b0c722958bb552c6910452106dfa1bb5c9b41b199",
+    "R03-D1": "5e68b96b76dfd4f58da0ff2c18cda34084670cd185536d5850f74e907588dd38",
+    "R03-D3": "cdbe848b68d1d76d2e9853ab81713b36d9486924e048a6c8fc7020b45ce6d932",
+    "R04-D1": "d2092f3f490efab90ff90dd65794177571e5046e6563d4276e6b1f420b74b06f",
+    "R04-D3": "e6bdc49db6c9d7cd2295d80bc0bfd579ffe6c65c07ed548d1a865be534482b0b",
+    "R05-D1": "73ec83a90c5d744d48ab80db9163df830576fa60893292335873f7a8e8627e76",
+    "R05-D3": "8d983081b76949ae8e2171e8fb69ed5ad0aba9f1579759f995bab745b416b533",
+    "R06-D1": "6dfd650eb3f0967d7c157432de4f7ec22b684f9464d65ec70689e24982943568",
+    "R06-D3": "1622305083ad6c9ec2c6a4eaf4fdabf0826dd26d4c3873bcd3fc214ce0517b40"
+  },
+  "semente": 2547591355,
+  "ordem": [
+    "R05-D3-2",
+    "R02-D3-3",
+    "R01-D1-3",
+    "R06-D3-1",
+    "R03-D1-3",
+    "R03-D3-1",
+    "R02-D3-2",
+    "R04-D3-1",
+    "R04-D3-2",
+    "R05-D1-3",
+    "R05-D1-1",
+    "R06-D3-2",
+    "R01-D1-1",
+    "R03-D1-2",
+    "R02-D3-1",
+    "R06-D1-1",
+    "R01-D1-2",
+    "R01-D3-3",
+    "R06-D1-3",
+    "R03-D3-2",
+    "R01-D3-1",
+    "R04-D1-1",
+    "R04-D1-2",
+    "R02-D1-2",
+    "R01-D3-2",
+    "R04-D3-3",
+    "R02-D1-3",
+    "R05-D1-2",
+    "R02-D1-1",
+    "R06-D1-2",
+    "R04-D1-3",
+    "R03-D1-1",
+    "R05-D3-1",
+    "R06-D3-3",
+    "R05-D3-3",
+    "R03-D3-3"
+  ]
+}

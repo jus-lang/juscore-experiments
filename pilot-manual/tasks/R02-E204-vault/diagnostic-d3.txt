@@ -1,0 +1,14 @@
+error[E204]: type 'Storage' has no field 'balance'
+  --> vault.jus:31:49
+   |
+31 |   { ops     := [transfer(storage.owner, storage.balance)],
+   |                                                 ^^^^^^^ unknown field
+   |
+note: 'Storage' has fields 'owner', 'unlockTime' and 'state'
+note: 'Context' has a field 'balance' of type 'Tez'
+note: 'Storage' declared here (vault.jus:8:11)
+help: access the balance from the entry context: replace 'storage.balance' with 'ctx.balance' at 31:41-31:56
+explanation[E204]: Field access and record updates require a field
+  declared in the type of the record being used. Different record
+  types can have different fields. Check the receiver's type and
+  use a field declared for that type.

@@ -1,0 +1,14 @@
+error[E302]: operator '+' is not defined for 'Tez' and 'Nat'
+  --> escrow.jus:50:50
+   |
+50 |       then { ops     := [transfer(storage.buyer, storage.price + 0)],
+   |                                                  ^^^^^^^^^^^^^^^^^ unsupported operand types
+   |
+note: the left operand 'storage.price' has type 'Tez'; the right operand '0' has type 'Nat'
+note: valid operand combinations for '+': 'Nat' and 'Nat'; 'Tez' and 'Tez'
+help: use a zero amount of type 'Tez': replace '0' with '0mutez' at 50:66-50:67
+help: remove the addition of zero: replace 'storage.price + 0' with 'storage.price' at 50:50-50:67
+explanation[E302]: An operator is applied to operand types for which
+  it is not defined. JusCore permits only the specified operand-type
+  combinations for arithmetic and comparison operators, with no
+  implicit conversions. Use a supported combination of operand types.

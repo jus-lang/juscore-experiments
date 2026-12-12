@@ -1,0 +1,14 @@
+error[E301]: type mismatch: expected 'Storage', found 'State'
+  --> vault.jus:32:16
+   |
+32 |     storage := Claimed }
+   |                ^^^^^^^ expected 'Storage', found 'State'
+   |
+note: the 'storage' field of 'Result' has type 'Storage'
+note: 'Claimed' is a constructor of 'State', not a storage record
+note: constructor 'Claimed' declared here (vault.jus:5:5)
+help: update the state field of the existing storage record: replace 'Claimed' with '{ storage with state := Claimed }' at 32:16-32:23
+explanation[E301]: An expression has a type different from the type
+  required by its context. JusCore has no subtyping or implicit
+  conversions. The expression must have the expected type; use a
+  suitable expression or an explicit conversion when one is available.

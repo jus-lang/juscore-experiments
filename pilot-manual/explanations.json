@@ -1,0 +1,8 @@
+{
+  "E201": "A name used in an expression must be defined and visible in the current scope. Local variables and parameters are available only within their scope. Record fields are accessed through a record expression, not as standalone variables.",
+  "E204": "Field access and record updates require a field declared in the type of the record being used. Different record types can have different fields. Check the receiver's type and use a field declared for that type.",
+  "E301": "An expression has a type different from the type required by its context. JusCore has no subtyping or implicit conversions. The expression must have the expected type; use a suitable expression or an explicit conversion when one is available.",
+  "E302": "An operator is applied to operand types for which it is not defined. JusCore permits only the specified operand-type combinations for arithmetic and comparison operators, with no implicit conversions. Use a supported combination of operand types.",
+  "E306": "A record literal must supply exactly the fields declared by its expected record type. A missing required field makes the literal incomplete. Supply a value of the declared type for each missing field.",
+  "E401": "A match expression must cover every constructor of the matched inductive type or Option type. A wildcard arm can cover otherwise unmatched constructors. Add the missing cases or a suitable wildcard, ensuring that the arms have compatible result types."
+}
